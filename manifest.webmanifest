@@ -1,9 +1,1 @@
-{
-  "name": "FORGE Training",
-  "short_name": "FORGE",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0b0d10",
-  "theme_color": "#0b0d10",
-  "description": "Free workout, running and nutrition tracker."
-}
+{"name":"FORGE Workout App","short_name":"FORGE","start_url":"./","display":"standalone","background_color":"#0b0d0f","theme_color":"#101214","description":"Hybrid training planner for Murph, running, strength and nutrition."}
