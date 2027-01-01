@@ -1,12 +1,9 @@
-# FORGE v2
-A free static web app/PWA for hybrid training.
+# FORGE v4 — simplified navigation
 
-## Publish on GitHub Pages
-Upload/replace `index.html`, `manifest.webmanifest`, and `sw.js` in the root of your existing `forge-workout` repository, then commit the changes. Keep GitHub Pages configured for `main` and `/ (root)`. Refresh the site after deployment.
+This update keeps the existing training, running, nutrition, plan, and progress features, but groups them under four main navigation tabs:
+- Workout: weekly schedule and strength log
+- Running: run log and history
+- Nutrition: barcode lookup, food diary, and macros
+- Progress & Plans: plan builder, overview, and progress dashboard
 
-## Features
-- 8-week training plan generator with goal, level, days/week, running baseline, long-run baseline, pull-up/push-up baseline, and equipment selections.
-- Weekly schedule view, strength logging, manual run logging with pace, daily macro totals, progress counts, and JSON export.
-- Local browser storage; data stays on the device/browser and is not synced across devices.
-
-Training generator output is a starting template, not individualized medical advice. Adjust volume based on recovery and ability.
+Upload the files in this folder to the root of the existing GitHub Pages repository, replacing files with the same names. The service worker cache is bumped to forge-v4.
